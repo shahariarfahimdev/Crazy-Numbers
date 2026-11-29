@@ -2,6 +2,8 @@
 
 A browser-based JavaScript project by **Shahariar Fahim**. Enter a count and click **Execute** to generate a grid of random numbers and letters with varied visual styles. The total number of generated items appears at the top.
 
+[Open the live demo](https://shahariarfahimdev.github.io/Crazy-Numbers/index.html)
+
 ## Technologies
 - HTML5
 - CSS3
