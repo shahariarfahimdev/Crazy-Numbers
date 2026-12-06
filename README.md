@@ -20,3 +20,9 @@ Open `index.html` in your browser. No installation required.
 
 ## Notes
 The original class exercise was adapted for sharing: the HTML input value was corrected and the random style selection now includes the last style class.
+
+## Portfolio navigation
+
+**Additional project · Project 21 of 27.** Small browser-based number and letter generator.
+
+[Browse projects in recommended order](https://github.com/shahariarfahimdev/ShahariarFahimDev-Studio#project-index--recommended-viewing-order).
